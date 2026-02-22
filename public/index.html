@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Battleships</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="status">Connecting...</div>
+    
+    <div id="modeSelect" class="hidden">
+      <h2>Select Game Mode</h2>
+      <div class="mode-options">
+        <button id="classicBtn" class="mode-btn">
+          <h3>🌊 Classic</h3>
+          <p>Traditional 10x10 grid</p>
+        </button>
+        <button id="islandBtn" class="mode-btn">
+          <h3>🏝️ Island</h3>
+          <p>Random island terrain</p>
+        </button>
+      </div>
+    </div>
+    
+    <div id="setup" class="hidden">
+      <h2>Place Your Ships</h2>
+      <div id="setupInfo">
+        <div>Ship: <span id="currentShip"></span></div>
+        <button id="rotateBtn">Rotate</button>
+      </div>
+      <div id="setupBoard" class="board"></div>
+      <button id="readyBtn" class="hidden">Ready!</button>
+    </div>
+
+    <div id="game" class="hidden">
+      <div id="turnInfo"></div>
+      <div class="boards">
+        <div>
+          <h3>Your Board</h3>
+          <div id="myBoard" class="board"></div>
+        </div>
+        <div>
+          <h3>Enemy Waters</h3>
+          <div id="enemyBoard" class="board"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
